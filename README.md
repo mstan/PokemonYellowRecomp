@@ -14,6 +14,16 @@ sprites) and reassembling a real ROM — *not* by binary-patching a `.gbc`. The
 Gen-2 content is pulled from pokecrystal's source at build time (no Crystal ROM
 needed), so the repo ships **source only — no ROM, binary, or patch**.
 
+## Screenshots
+
+### Viewport sizes
+
+#### Yellow
+
+| Original | Landscape | Portrait |
+| --- | --- | --- |
+| ![Yellow — Original](docs/screenshots/yellow-normal.png) | ![Yellow — Landscape](docs/screenshots/yellow-landscape.png) | ![Yellow — Portrait](docs/screenshots/yellow-portrait.png) |
+
 ## Layout
 
 ```
