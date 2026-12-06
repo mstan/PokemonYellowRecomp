@@ -2,7 +2,7 @@
   "format": 2,
   "id": "pokemon-yellow",
   "name": "Pok\u00e9mon Yellow",
-  "engine_revision": "32d0239ef49e06e9b3e6716e50bb3e4da5dd551f",
+  "engine_revision": "faf51392bf02e041c949dad29ee11bb8ebb33453",
   "default": "yellow",
   "legacy_preferences": true,
   "games": {
@@ -15,7 +15,55 @@
       "native_data": "yellow-gen2",
       "mod_author": "gbcllr contributors",
       "legacy_save": "Pokemon_Yellow_Stock",
-      "legacy_extended_save": "Pokemon_Yellow_Extended"
+      "legacy_extended_save": "Pokemon_Yellow_Extended",
+      "content_sources": [
+        {
+          "id": "crystal-en-1.1",
+          "name": "Pokemon Crystal (English v1.1)",
+          "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2"
+        }
+      ],
+      "native_hooks": {
+        "gen1-species": [
+          [0, 4911],
+          [0, 11923],
+          [0, 5127],
+          [16, 20614],
+          [16, 20637],
+          [28, 24723],
+          [28, 24724],
+          [11, 32132]
+        ],
+        "gen1-instructions": [
+          [0, 4911],
+          [0, 11923],
+          [0, 5127],
+          [0, 9231],
+          [0, 10881],
+          [0, 20614],
+          [0, 20637],
+          [0, 24723],
+          [0, 24724],
+          [0, 32132]
+        ],
+        "gen1-count": [
+          [0, 10881]
+        ],
+        "gen1-picture-return": [
+          [0, 9231]
+        ],
+        "gen1-dex-counts": [
+          [1, 24131, 54007],
+          [7, 21072, 54007],
+          [7, 26984, 54007],
+          [16, 16707, 54007],
+          [17, 16758, 54007],
+          [18, 18355, 54007],
+          [22, 20548, 54007],
+          [16, 16687, 54026],
+          [17, 16745, 54026]
+        ]
+      }
     }
   }
 }
