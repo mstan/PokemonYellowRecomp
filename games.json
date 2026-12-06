@@ -1,0 +1,21 @@
+{
+  "format": 2,
+  "id": "pokemon-yellow",
+  "name": "Pok\u00e9mon Yellow",
+  "engine_revision": "32d0239ef49e06e9b3e6716e50bb3e4da5dd551f",
+  "default": "yellow",
+  "legacy_preferences": true,
+  "games": {
+    "yellow": {
+      "title": "Pok\u00e9mon Yellow",
+      "model": "cgb",
+      "sha256": "8cbaa499397e4f1a679c992ea9382a2dd7942ab398b48c19829c2d9529de47bf",
+      "boxart": "recomp/launcher/boxart.tga",
+      "mod": "builtin:yellow-extended",
+      "native_data": "yellow-gen2",
+      "mod_author": "gbcllr contributors",
+      "legacy_save": "Pokemon_Yellow_Stock",
+      "legacy_extended_save": "Pokemon_Yellow_Extended"
+    }
+  }
+}
