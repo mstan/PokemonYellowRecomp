@@ -2,7 +2,7 @@
   "format": 2,
   "id": "pokemon-yellow",
   "name": "Pok\u00e9mon Yellow",
-  "engine_revision": "e06379d851d79017d365c4f516b8417840c2d0eb",
+  "engine_revision": "faf51392bf02e041c949dad29ee11bb8ebb33453",
   "default": "yellow",
   "legacy_preferences": true,
   "games": {
