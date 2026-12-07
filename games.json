@@ -2,7 +2,7 @@
   "format": 2,
   "id": "pokemon-yellow",
   "name": "Pok\u00e9mon Yellow",
-  "engine_revision": "faf51392bf02e041c949dad29ee11bb8ebb33453",
+  "engine_revision": "09c40cb214a67a4422c87e6d7a19cd451e5f8d35",
   "default": "yellow",
   "legacy_preferences": true,
   "games": {
@@ -19,7 +19,7 @@
       "content_sources": [
         {
           "id": "crystal-en-1.1",
-          "name": "Pokemon Crystal (English v1.1)",
+          "name": "Pok\u00e9mon Crystal (English v1.1)",
           "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2"
         }
       ],
