@@ -19,3 +19,15 @@ python gbcllr/tools/package_game.py --manifest games.json --rom yellow=/owned/ye
 Windows applications include their local data reader and do not require a Python installation. Linux packaging has not been newly qualified by this migration.
 
 Pokemon artwork belongs to Nintendo, Creatures and GAME FREAK.
+
+## License
+
+For this project's code covered by the [PolyForm Noncommercial License](LICENSE),
+[PERMISSIONS.md](PERMISSIONS.md) grants standing permission for voluntary
+donations, sponsorships, and advertising revenue, including support for broader
+development initiatives. Payment must not buy access to the software, games
+built with it, or their updates, features, or game content, including early access.
+
+Matthew Stanley has authority from the relevant copyright holders to grant
+these permissions for the project's PolyForm-covered code. Third-party
+components and code explicitly licensed under other terms retain those terms.
